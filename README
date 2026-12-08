@@ -8,6 +8,8 @@ widget library.
 It also includes a few general purpose command-line tools that it was
 developed in the context of.
 
+This project is not operated by or associated with Google LLC.
+
 Basic overview:
 
 termlist::
